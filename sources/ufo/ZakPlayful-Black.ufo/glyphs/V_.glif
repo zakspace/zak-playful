@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="748"/>
+  <unicode hex="0056"/>
+  <anchor x="374" y="745" name="top"/>
+  <anchor x="374" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="464" y="0" type="line"/>
+      <point x="476" y="0"/>
+      <point x="490" y="9"/>
+      <point x="494" y="21" type="curve"/>
+      <point x="733" y="655" type="line"/>
+      <point x="742" y="680"/>
+      <point x="729" y="700"/>
+      <point x="702" y="700" type="curve"/>
+      <point x="592" y="700" type="line"/>
+      <point x="579" y="700"/>
+      <point x="566" y="691"/>
+      <point x="561" y="679" type="curve"/>
+      <point x="383" y="206" type="line"/>
+      <point x="378" y="193"/>
+      <point x="370" y="193"/>
+      <point x="365" y="206" type="curve"/>
+      <point x="187" y="679" type="line"/>
+      <point x="183" y="691"/>
+      <point x="169" y="700"/>
+      <point x="156" y="700" type="curve"/>
+      <point x="46" y="700" type="line"/>
+      <point x="19" y="700"/>
+      <point x="6" y="680"/>
+      <point x="15" y="655" type="curve"/>
+      <point x="254" y="21" type="line"/>
+      <point x="258" y="9"/>
+      <point x="272" y="0"/>
+      <point x="285" y="0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

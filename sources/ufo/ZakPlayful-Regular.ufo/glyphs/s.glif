@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s" format="2">
+  <advance width="410"/>
+  <unicode hex="0073"/>
+  <anchor x="205" y="585" name="top"/>
+  <anchor x="205" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="310" y="509"/>
+      <point x="258" y="532"/>
+      <point x="196" y="532" type="curve"/>
+      <point x="93" y="532"/>
+      <point x="18" y="469"/>
+      <point x="18" y="384" type="curve"/>
+      <point x="18" y="298"/>
+      <point x="93" y="235"/>
+      <point x="196" y="235" type="curve"/>
+      <point x="265" y="235"/>
+      <point x="317" y="197"/>
+      <point x="317" y="144" type="curve"/>
+      <point x="317" y="92"/>
+      <point x="265" y="53"/>
+      <point x="196" y="53" type="curve"/>
+      <point x="152" y="53"/>
+      <point x="115" y="68"/>
+      <point x="94" y="92" type="curve"/>
+      <point x="88" y="99"/>
+      <point x="78" y="103"/>
+      <point x="69" y="99" type="curve"/>
+      <point x="36" y="86" type="line"/>
+      <point x="25" y="81"/>
+      <point x="21" y="69"/>
+      <point x="28" y="60" type="curve"/>
+      <point x="62" y="16"/>
+      <point x="123" y="-12"/>
+      <point x="196" y="-12" type="curve"/>
+      <point x="308" y="-12"/>
+      <point x="392" y="54"/>
+      <point x="392" y="144" type="curve"/>
+      <point x="392" y="234"/>
+      <point x="308" y="300"/>
+      <point x="196" y="300" type="curve"/>
+      <point x="135" y="300"/>
+      <point x="90" y="336"/>
+      <point x="90" y="384" type="curve"/>
+      <point x="90" y="432"/>
+      <point x="135" y="467"/>
+      <point x="196" y="467" type="curve"/>
+      <point x="231" y="467"/>
+      <point x="260" y="455"/>
+      <point x="279" y="436" type="curve"/>
+      <point x="286" y="430"/>
+      <point x="297" y="426"/>
+      <point x="305" y="431" type="curve"/>
+      <point x="335" y="445" type="line"/>
+      <point x="345" y="450"/>
+      <point x="349" y="462"/>
+      <point x="341" y="471" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

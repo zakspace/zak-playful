@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="2">
+  <advance width="407"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="363" y="51"/>
+      <point x="349" y="66"/>
+      <point x="328" y="66" type="curve"/>
+      <point x="308" y="66"/>
+      <point x="293" y="51"/>
+      <point x="293" y="31" type="curve"/>
+      <point x="293" y="11"/>
+      <point x="308" y="-4"/>
+      <point x="328" y="-4" type="curve"/>
+      <point x="349" y="-4"/>
+      <point x="363" y="11"/>
+      <point x="363" y="31" type="curve"/>
+    </contour>
+    <contour>
+      <point x="238" y="51"/>
+      <point x="224" y="66"/>
+      <point x="204" y="66" type="curve"/>
+      <point x="183" y="66"/>
+      <point x="169" y="51"/>
+      <point x="169" y="31" type="curve"/>
+      <point x="169" y="11"/>
+      <point x="183" y="-4"/>
+      <point x="204" y="-4" type="curve"/>
+      <point x="224" y="-4"/>
+      <point x="238" y="11"/>
+      <point x="238" y="31" type="curve"/>
+    </contour>
+    <contour>
+      <point x="114" y="51"/>
+      <point x="99" y="66"/>
+      <point x="79" y="66" type="curve"/>
+      <point x="58" y="66"/>
+      <point x="44" y="51"/>
+      <point x="44" y="31" type="curve"/>
+      <point x="44" y="11"/>
+      <point x="58" y="-4"/>
+      <point x="79" y="-4" type="curve"/>
+      <point x="99" y="-4"/>
+      <point x="114" y="11"/>
+      <point x="114" y="31" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft" format="2">
+  <advance width="255"/>
+  <unicode hex="005B"/>
+  <outline>
+    <contour>
+      <point x="223" y="-176" type="line"/>
+      <point x="230" y="-176"/>
+      <point x="235" y="-171"/>
+      <point x="235" y="-164" type="curve"/>
+      <point x="235" y="-145" type="line"/>
+      <point x="235" y="-138"/>
+      <point x="230" y="-133"/>
+      <point x="223" y="-133" type="curve"/>
+      <point x="116" y="-133" type="line"/>
+      <point x="114" y="-133"/>
+      <point x="112" y="-131"/>
+      <point x="112" y="-129" type="curve"/>
+      <point x="112" y="713" type="line"/>
+      <point x="112" y="715"/>
+      <point x="114" y="717"/>
+      <point x="116" y="717" type="curve"/>
+      <point x="223" y="717" type="line"/>
+      <point x="230" y="717"/>
+      <point x="235" y="722"/>
+      <point x="235" y="729" type="curve"/>
+      <point x="235" y="748" type="line"/>
+      <point x="235" y="755"/>
+      <point x="230" y="760"/>
+      <point x="223" y="760" type="curve"/>
+      <point x="78" y="760" type="line"/>
+      <point x="71" y="760"/>
+      <point x="66" y="755"/>
+      <point x="66" y="748" type="curve"/>
+      <point x="66" y="-164" type="line"/>
+      <point x="66" y="-171"/>
+      <point x="71" y="-176"/>
+      <point x="78" y="-176" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

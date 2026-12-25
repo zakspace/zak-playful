@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s" format="2">
+  <advance width="426"/>
+  <unicode hex="0073"/>
+  <anchor x="213" y="585" name="top"/>
+  <anchor x="213" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="321" y="509"/>
+      <point x="267" y="532"/>
+      <point x="204" y="532" type="curve"/>
+      <point x="96" y="532"/>
+      <point x="17" y="467"/>
+      <point x="17" y="380" type="curve"/>
+      <point x="17" y="292"/>
+      <point x="96" y="228"/>
+      <point x="204" y="228" type="curve"/>
+      <point x="268" y="228"/>
+      <point x="316" y="194"/>
+      <point x="316" y="148" type="curve"/>
+      <point x="316" y="102"/>
+      <point x="268" y="68"/>
+      <point x="204" y="68" type="curve"/>
+      <point x="165" y="68"/>
+      <point x="133" y="80"/>
+      <point x="113" y="99" type="curve"/>
+      <point x="105" y="106"/>
+      <point x="93" y="111"/>
+      <point x="83" y="107" type="curve"/>
+      <point x="40" y="90" type="line"/>
+      <point x="27" y="84"/>
+      <point x="21" y="70"/>
+      <point x="31" y="58" type="curve"/>
+      <point x="67" y="15"/>
+      <point x="129" y="-12"/>
+      <point x="204" y="-12" type="curve"/>
+      <point x="322" y="-12"/>
+      <point x="409" y="56"/>
+      <point x="409" y="148" type="curve"/>
+      <point x="409" y="240"/>
+      <point x="322" y="308"/>
+      <point x="204" y="308" type="curve"/>
+      <point x="148" y="308"/>
+      <point x="106" y="338"/>
+      <point x="106" y="380" type="curve"/>
+      <point x="106" y="421"/>
+      <point x="148" y="452"/>
+      <point x="204" y="452" type="curve"/>
+      <point x="234" y="452"/>
+      <point x="260" y="443"/>
+      <point x="277" y="429" type="curve"/>
+      <point x="286" y="421"/>
+      <point x="298" y="418"/>
+      <point x="308" y="423" type="curve"/>
+      <point x="347" y="441" type="line"/>
+      <point x="360" y="447"/>
+      <point x="364" y="462"/>
+      <point x="355" y="472" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

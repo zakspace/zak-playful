@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030A" format="2">
+  <unicode hex="030A"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="95" y="142"/>
+      <point x="55" y="180"/>
+      <point x="0" y="180" type="curve"/>
+      <point x="-55" y="180"/>
+      <point x="-95" y="142"/>
+      <point x="-95" y="90" type="curve"/>
+      <point x="-95" y="38"/>
+      <point x="-55" y="0"/>
+      <point x="0" y="0" type="curve"/>
+      <point x="55" y="0"/>
+      <point x="95" y="38"/>
+      <point x="95" y="90" type="curve"/>
+    </contour>
+    <contour>
+      <point x="23" y="76"/>
+      <point x="13" y="66"/>
+      <point x="0" y="66" type="curve"/>
+      <point x="-13" y="66"/>
+      <point x="-23" y="76"/>
+      <point x="-23" y="90" type="curve"/>
+      <point x="-23" y="104"/>
+      <point x="-13" y="114"/>
+      <point x="0" y="114" type="curve"/>
+      <point x="13" y="114"/>
+      <point x="23" y="104"/>
+      <point x="23" y="90" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

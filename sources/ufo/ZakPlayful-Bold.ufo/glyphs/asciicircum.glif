@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="421"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="108" y="420" type="line"/>
+      <point x="117" y="420"/>
+      <point x="129" y="427"/>
+      <point x="133" y="435" type="curve"/>
+      <point x="203" y="565" type="line"/>
+      <point x="207" y="573"/>
+      <point x="214" y="573"/>
+      <point x="218" y="565" type="curve"/>
+      <point x="287" y="435" type="line"/>
+      <point x="292" y="427"/>
+      <point x="303" y="420"/>
+      <point x="313" y="420" type="curve"/>
+      <point x="376" y="420" type="line"/>
+      <point x="403" y="420"/>
+      <point x="414" y="439"/>
+      <point x="401" y="463" type="curve"/>
+      <point x="283" y="685" type="line"/>
+      <point x="278" y="693"/>
+      <point x="267" y="700"/>
+      <point x="257" y="700" type="curve"/>
+      <point x="164" y="700" type="line"/>
+      <point x="154" y="700"/>
+      <point x="143" y="693"/>
+      <point x="138" y="685" type="curve"/>
+      <point x="20" y="463" type="line"/>
+      <point x="7" y="439"/>
+      <point x="18" y="420"/>
+      <point x="45" y="420" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="280"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="200" y="-83"/>
+      <point x="253" y="88"/>
+      <point x="253" y="292" type="curve"/>
+      <point x="253" y="496"/>
+      <point x="200" y="667"/>
+      <point x="116" y="769" type="curve"/>
+      <point x="104" y="782"/>
+      <point x="84" y="783"/>
+      <point x="71" y="771" type="curve"/>
+      <point x="23" y="726" type="line"/>
+      <point x="12" y="716"/>
+      <point x="9" y="699"/>
+      <point x="15" y="685" type="curve"/>
+      <point x="54" y="600"/>
+      <point x="78" y="459"/>
+      <point x="78" y="292" type="curve"/>
+      <point x="78" y="125"/>
+      <point x="54" y="-16"/>
+      <point x="15" y="-101" type="curve"/>
+      <point x="9" y="-115"/>
+      <point x="12" y="-132"/>
+      <point x="23" y="-142" type="curve"/>
+      <point x="71" y="-187" type="line"/>
+      <point x="84" y="-199"/>
+      <point x="104" y="-198"/>
+      <point x="116" y="-185" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

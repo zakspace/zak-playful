@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessj" format="2">
+  <advance width="311"/>
+  <unicode hex="0237"/>
+  <anchor x="213" y="585" name="top"/>
+  <anchor x="213" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="175" y="-132"/>
+      <point x="154" y="-157"/>
+      <point x="126" y="-157" type="curve"/>
+      <point x="112" y="-157"/>
+      <point x="100" y="-151"/>
+      <point x="91" y="-140" type="curve"/>
+      <point x="84" y="-132"/>
+      <point x="73" y="-127"/>
+      <point x="63" y="-131" type="curve"/>
+      <point x="29" y="-145" type="line"/>
+      <point x="19" y="-149"/>
+      <point x="15" y="-160"/>
+      <point x="20" y="-169" type="curve"/>
+      <point x="42" y="-204"/>
+      <point x="80" y="-226"/>
+      <point x="126" y="-226" type="curve"/>
+      <point x="198" y="-226"/>
+      <point x="251" y="-172"/>
+      <point x="251" y="-98" type="curve"/>
+      <point x="251" y="501" type="line"/>
+      <point x="251" y="512"/>
+      <point x="242" y="520"/>
+      <point x="232" y="520" type="curve"/>
+      <point x="194" y="520" type="line"/>
+      <point x="183" y="520"/>
+      <point x="175" y="512"/>
+      <point x="175" y="501" type="curve"/>
+      <point x="175" y="-98" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>750</integer>
+    <key>capHeight</key>
+    <integer>700</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Zak Playful Project Authors (https://github.com/YOUR-USERNAME/zakplayful)</string>
+    <key>descender</key>
+    <integer>-220</integer>
+    <key>familyName</key>
+    <string>Zak Playful</string>
+    <key>italicAngle</key>
+    <integer>0</integer>
+    <key>openTypeHheaAscender</key>
+    <integer>895</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-355</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>A geometric playful sans serif.</string>
+    <key>openTypeNameDesigner</key>
+    <string>ZakPlayful Project Authors</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1.</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameVersion</key>
+    <string>Version 1.000</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+      <integer>8</integer>
+    </array>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>895</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-355</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>300</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>940</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>270</integer>
+    <key>postscriptBlueValues</key>
+    <array>
+      <integer>-12</integer>
+      <integer>0</integer>
+      <integer>520</integer>
+      <integer>532</integer>
+      <integer>700</integer>
+      <integer>712</integer>
+      <integer>750</integer>
+      <integer>762</integer>
+    </array>
+    <key>postscriptFontName</key>
+    <string>ZakPlayful-Light</string>
+    <key>postscriptFullName</key>
+    <string>Zak Playful Light</string>
+    <key>postscriptOtherBlues</key>
+    <array>
+      <integer>-232</integer>
+      <integer>-220</integer>
+    </array>
+    <key>postscriptStemSnapH</key>
+    <array>
+      <integer>43</integer>
+    </array>
+    <key>postscriptStemSnapV</key>
+    <array>
+      <integer>46</integer>
+    </array>
+    <key>styleMapFamilyName</key>
+    <string>Zak Playful Light</string>
+    <key>styleMapStyleName</key>
+    <string>regular</string>
+    <key>styleName</key>
+    <string>Light</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+    <key>xHeight</key>
+    <integer>520</integer>
+  </dict>
+</plist>
